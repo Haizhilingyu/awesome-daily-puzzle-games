@@ -2,7 +2,7 @@
 
 Discover a new puzzle every day. A curated directory of free browser games maintained by [Puzzlday](https://puzzlday.com/).
 
-[**Play today's puzzles ↗**](https://puzzlday.com/) · [Editorial policy](https://puzzlday.com/about) · [Report a listing problem](https://github.com/Haizhilingyu/awesome-daily-puzzle-games/issues/new/choose)
+[**Play today's puzzles ↗**](https://puzzlday.com/) · [**Submission tracker**](SUBMISSIONS.md) · [🔔 Follow submission updates](https://github.com/Haizhilingyu/awesome-daily-puzzle-games/issues/2) · [Editorial policy](https://puzzlday.com/about) · [Report a listing problem](https://github.com/Haizhilingyu/awesome-daily-puzzle-games/issues/new/choose)
 
 **116** catalog games · **18** legacy listings awaiting review · **134** links total  
 Last synchronized: **December 26, 2026**
@@ -13,12 +13,12 @@ Last synchronized: **December 26, 2026**
 
 | Category | Games | Details | 🟢 Submitted | 🟡 Contact | 🔵 Discovered | ⚪ Unrecorded |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| [🔤 Word Puzzles](#word-puzzles) | **16** | 0 | 6 | 5 | 0 | 5 |
-| [🧠 Trivia and General Knowledge](#trivia-and-general-knowledge) | **39** | 2 | 15 | 16 | 0 | 8 |
-| [🌍 Geography and Maps](#geography-and-maps) | **19** | 1 | 4 | 9 | 0 | 6 |
-| [🧩 Grids and Logic](#grids-and-logic) | **42** | 1 | 13 | 23 | 0 | 6 |
-| [⏳ Legacy listings — review required](#legacy-listings-pending-review) | **18** | 0 | 10 | 7 | 0 | 1 |
-| **Total** | **134** | **4** | **48** | **60** | **0** | **26** |
+| [🔤 Word Puzzles](#word-puzzles) | **16** | 0 | 8 | 4 | 0 | 4 |
+| [🧠 Trivia and General Knowledge](#trivia-and-general-knowledge) | **39** | 2 | 17 | 15 | 0 | 7 |
+| [🌍 Geography and Maps](#geography-and-maps) | **19** | 1 | 5 | 9 | 0 | 5 |
+| [🧩 Grids and Logic](#grids-and-logic) | **42** | 1 | 19 | 20 | 0 | 3 |
+| [⏳ Legacy listings — review required](#legacy-listings-pending-review) | **18** | 0 | 13 | 5 | 0 | 0 |
+| **Total** | **134** | **4** | **62** | **53** | **0** | **19** |
 
 **Origin key:** 🟢 **Submitted** = explicit submission evidence · 🟡 **Contact** = related community correspondence; original source unconfirmed · 🔵 **Discovered** = documented editorial discovery (none confirmed yet) · ⚪ **Unrecorded** = historical origin unknown.
 
@@ -35,12 +35,12 @@ Each title opens the original game. The smaller text under the mechanics shows d
 | [**Emojizzle**](<https://emojizzle.com/>) | ✅ Listed | — None | Emoji Clues · Phrase Deduction · Untimed<br><sub>Free daily + Practice mode</sub> | 2 min | 🟢 Submitted | 2026-12-24 |
 | [**Hearoglyphics**](<https://www.hearoglyphics.com/?utm_source=puzzlday&utm_medium=referral&utm_campaign=directory_listings>) | ✅ Listed | — None | Rebus · Visual Wordplay · Untimed<br><sub>Daily free + Puzzle Archive</sub> | 3 min | 🟡 Contact | 2026-12-17 |
 | [**Jinxed**](<https://jinxed.game/>) | ✅ Listed | — None | Rare-Answer · Timed · Wordplay<br><sub>Daily + Past Editions + Party Rooms</sub> | 2 min | 🟡 Contact | 2026-12-17 |
-| [**LEAST**](<https://leastgame.com/>) | ✅ Listed | — None | 5-Letter Word · Rare-Answer · Live Crowd Count<br><sub>Daily round</sub> | 3 min | 🟡 Contact | 2026-12-16 |
+| [**LEAST**](<https://leastgame.com/>) | ✅ Listed | — None | 5-Letter Word · Rare-Answer · Live Crowd Count<br><sub>Daily round</sub> | 3 min | 🟢 Submitted | 2026-12-16 |
 | [**Letterburn**](<https://letterburn.io/>) | ✅ Listed | — None | Word Deduction · Letter Bank · Untimed<br><sub>Free daily + Past Puzzles (Continue as Guest)</sub> | 3 min | 🟢 Submitted | 2026-12-24 |
 | [**Outlier**](<https://playoutlier.com/>) | ✅ Listed | — None | Word Hunt · Rare-Answer · Untimed<br><sub>Daily round</sub> | 4 min | ⚪ Unrecorded | 2026-12-16 |
 | [**SayBackwards Daily**](<https://saybackwards.com/daily/>) | ✅ Listed | — None | Audio Wordplay · Backwards Speech · Untimed<br><sub>Free daily (midnight UTC) + solo theme packs</sub> | 1 min | 🟢 Submitted | 2026-12-24 |
 | [**The Puzzle Club: Daily Word Search**](<https://wordsearchpuzzles.cc/daily>) | ✅ Listed | — None | Word Search · Themed Grid · Untimed<br><sub>Daily + Daily Mini + Archive + Print</sub> | 4 min | 🟡 Contact | 2026-12-17 |
-| [**Tie-In**](<https://playtiein.com/>) | ✅ Listed | — None | Word Association · Bridge Word · Untimed<br><sub>Free daily (5 rounds) + past answers</sub> | 3 min | ⚪ Unrecorded | 2026-12-24 |
+| [**Tie-In**](<https://playtiein.com/>) | ✅ Listed | — None | Word Association · Bridge Word · Untimed<br><sub>Free daily (5 rounds) + past answers</sub> | 3 min | 🟢 Submitted | 2026-12-24 |
 | [**Tilemates**](<https://playtilemates.com/?solo=daily>) | ✅ Listed | — None | 5-Letter Word · Deduction · Untimed<br><sub>Free daily + Race, Co-op & Solo unlimited</sub> | 2 min | 🟢 Submitted | 2026-12-24 |
 | [**TrioNine**](<https://trionine.day/>) | ✅ Listed | — None | Word groups · Deduction · Untimed<br><sub>Daily (100-puzzle cycle) + free unlimited practice</sub> | 2 min | 🟡 Contact | 2026-12-22 |
 | [**Waffle**](<https://wafflegame.net/>) | ✅ Listed | — None | Tile Swap · 5-Letter Word · Untimed<br><sub>Daily + Deluxe weekly</sub> | 3 min | ⚪ Unrecorded | 2026-12-16 |
@@ -54,14 +54,14 @@ Each title opens the original game. The smaller text under the mechanics shows d
 | Game ↗ | Puzzlday | Detail page | Gameplay & access | Time | Origin | Site checked |
 | :--- | :---: | :---: | :--- | :---: | :--- | :---: |
 | [**Altwyn**](<https://altwyn.com/>) | ✅ Listed | — None | 5-Round Trivia · Wager · Untimed<br><sub>Free daily flight (extra modes optional)</sub> | 3 min | 🟢 Submitted | 2026-12-24 |
-| [**Anglersea**](<https://anglersea.com/>) | ✅ Listed | — None | Rare-Answer · Timed · Trivia<br><sub>Free daily (midnight ET) + Storm Dive, Riptide & Archive</sub> | 5 min | 🟡 Contact | 2026-12-24 |
+| [**Anglersea**](<https://anglersea.com/>) | ✅ Listed | — None | Rare-Answer · Timed · Trivia<br><sub>Free daily (midnight ET) + Storm Dive, Riptide & Archive</sub> | 5 min | 🟢 Submitted | 2026-12-24 |
 | [**Ballpark Daily Challenge**](<https://ballpark.games/daily/>) | ✅ Listed | — None | Estimation · One Guess · Untimed<br><sub>Free daily (midnight PT) + 5-question Holiday Edition</sub> | 1 min | 🟡 Contact | 2026-12-24 |
 | [**Beat Darwin**](<https://beatdarwin.com/>) | ✅ Listed | — None | Photo Quiz · Wildlife Trivia · Untimed<br><sub>Daily + species archive</sub> | 2 min | 🟢 Submitted | 2026-12-17 |
 | [**Clued**](<https://clued.today/?utm_source=directory&utm_medium=referral&utm_campaign=launch>) | ✅ Listed | — None | News Quiz · Timed · Trivia<br><sub>Weekday daily</sub> | 4 min | 🟢 Submitted | 2026-12-16 |
 | [**Cosmillion**](<https://cosmillion.com/>) | ✅ Listed | — None | Rare-Answer · Timed · Trivia<br><sub>Archive</sub> | 3 min | ⚪ Unrecorded | 2026-12-16 |
 | [**Daily 360 Game**](<https://daily360game.com/>) | ✅ Listed | — None | General knowledge · Point allocation · Timed<br><sub>Free daily · archive and practice offered</sub> | 5 min | 🟡 Contact | 2026-12-22 |
 | [**Daily Chase**](<https://playdailychase.com/>) | ✅ Listed | — None | Timed Trivia · Multiple Choice · Speed Run<br><sub>Daily + Practice mode</sub> | 3 min | 🟢 Submitted | 2026-12-17 |
-| [**Daily Guess the Language**](<https://www.impostergames.io/language/language-daily.html>) | ✅ Listed | — None | Audio Quiz · Language · Geography<br><sub>Free daily</sub> | 4 min | ⚪ Unrecorded | 2026-12-16 |
+| [**Daily Guess the Language**](<https://www.impostergames.io/language/language-daily.html>) | ✅ Listed | — None | Audio Quiz · Language · Geography<br><sub>Free daily</sub> | 4 min | 🟢 Submitted | 2026-12-16 |
 | [**Deep Cuts**](<https://www.addictingsports.com/deep-cuts?utm_source=puzzlday&utm_medium=referral&utm_campaign=deepcuts_1216>) | ✅ Listed | — None | Rare-Answer · Sports Trivia · Timed<br><sub>Free daily</sub> | 4 min | 🟢 Submitted | 2026-12-17 |
 | [**Deepcut Duel**](<https://deepcutduel.com/>) | ✅ Listed | — None | Rare-Answer · Trivia · Untimed<br><sub>Free daily</sub> | 3 min | 🟡 Contact | 2026-12-16 |
 | [**Factle**](<https://frontofficesports.com/trivia/factle/>) | ✅ Listed | — None | Top-5 Ranking · Statistics · Untimed<br><sub>Free daily</sub> | 3 min | ⚪ Unrecorded | 2026-12-16 |
@@ -101,7 +101,7 @@ Each title opens the original game. The smaller text under the mechanics shows d
 | :--- | :---: | :---: | :--- | :---: | :--- | :---: |
 | [**Anthropeum Game**](<https://www.anthropeum.games/>) | ✅ Listed | — None | Artifact Pin · History Era · Untimed<br><sub>Daily + Unlimited Practice + Archive</sub> | 5 min | ⚪ Unrecorded | 2026-12-17 |
 | [**China Provinces Map Quiz**](<https://thecantonesecook.com/china-provinces-map-quiz/>) | ✅ Listed | — None | Map Pin · China Geography · Untimed<br><sub>Free daily + Learn Atlas, Type Recall & Study Drills</sub> | 3 min | 🟡 Contact | 2026-12-24 |
-| [**Daily CityPin**](<https://www.impostergames.io/citypin/citypin-daily.html>) | ✅ Listed | — None | Map Pin · City Trivia · Timed<br><sub>Free daily</sub> | 4 min | ⚪ Unrecorded | 2026-12-16 |
+| [**Daily CityPin**](<https://www.impostergames.io/citypin/citypin-daily.html>) | ✅ Listed | — None | Map Pin · City Trivia · Timed<br><sub>Free daily</sub> | 4 min | 🟢 Submitted | 2026-12-16 |
 | [**Farflung**](<https://farflung.game/>) | ✅ Listed | [✅ Review](<https://puzzlday.com/games/farflung>) | Map Pin · Rare-Answer · Optional timer<br><sub>Daily + Unlimited, Survival, Links & 3x3 Grid</sub> | 3 min | ⚪ Unrecorded | 2026-12-17 |
 | [**Flagzy Combo**](<https://flagzy.io/combo>) | ✅ Listed | — None | 3-Clue Country · Timed · World Geography<br><sub>Free daily (00:00 UTC) + Endless Rescue</sub> | 2 min | 🟡 Contact | 2026-12-24 |
 | [**Globle**](<https://globle-game.com/>) | ✅ Listed | — None | 3D Globe · Proximity Heat · Untimed<br><sub>Practice mode</sub> | 3 min | ⚪ Unrecorded | 2026-12-16 |
@@ -129,10 +129,10 @@ Each title opens the original game. The smaller text under the mechanics shows d
 | [**Anything Grid**](<https://anythinggrid.com/>) | ✅ Listed | [✅ Review](<https://puzzlday.com/games/anything-grid>) | 3x3 Grid · Rare-Answer · Untimed<br><sub>Daily round</sub> | 4 min | ⚪ Unrecorded | 2026-12-17 |
 | [**Arrow Away**](<https://arrowaway.com/daily>) | ✅ Listed | — None | Spatial Logic · Board Clear · Stopwatch<br><sub>Free daily + 14-day Archive, Arrow Art & Hard mode (no ads)</sub> | 3 min | 🟡 Contact | 2026-12-24 |
 | [**Beat My Board**](<https://beatmyboard.com/play>) | ✅ Listed | — None | Number Grid · Timed · Chain Scoring<br><sub>Daily + unlimited browser replays</sub> | 1 min | 🟢 Submitted | 2026-12-17 |
-| [**Candlune Daily**](<https://candlune.com/daily>) | ✅ Listed | — None | Market Chart · 5 Checkpoints · Untimed<br><sub>Free daily</sub> | 2 min | 🟡 Contact | 2026-12-17 |
+| [**Candlune Daily**](<https://candlune.com/daily>) | ✅ Listed | — None | Market Chart · 5 Checkpoints · Untimed<br><sub>Free daily</sub> | 2 min | 🟢 Submitted | 2026-12-17 |
 | [**Cat Sudoku Game**](<https://catsudokugame.com/daily>) | ✅ Listed | — None | Region Grid · Placement Logic · Stopwatch<br><sub>Free daily + past dates, 999 levels & Endless mode</sub> | 3 min | 🟢 Submitted | 2026-12-24 |
 | [**Catfishing**](<https://catfishing.net/>) | ✅ Listed | — None | Wikipedia · Category Tags · Untimed<br><sub>Free archive</sub> | 5 min | ⚪ Unrecorded | 2026-12-16 |
-| [**Color From Memory**](<https://colorfrommemory.com/>) | ✅ Listed | — None | Color recall · Visual memory · Untimed input<br><sub>Free daily · practice and endless modes offered</sub> | 2 min | ⚪ Unrecorded | 2026-12-22 |
+| [**Color From Memory**](<https://colorfrommemory.com/>) | ✅ Listed | — None | Color recall · Visual memory · Untimed input<br><sub>Free daily · practice and endless modes offered</sub> | 2 min | 🟢 Submitted | 2026-12-22 |
 | [**Color Harmony**](<https://onlinepuzzle.cc/color-gradient-puzzle/>) | ✅ Listed | — None | Color sorting · 5×5 Grid · Untimed<br><sub>Classic and Unlimited modes</sub> | 2 min | 🟢 Submitted | 2026-12-18 |
 | [**Daily Ludo Challenge**](<https://playludo.org/daily-challenge>) | ✅ Listed | — None | Board Tactics · Fixed Dice · Untimed<br><sub>Daily Challenge + Achievements</sub> | 3 min | 🟡 Contact | 2026-12-17 |
 | [**Daily Mahjong Solitaire**](<https://mahjonggame.online/daily-mahjong>) | ✅ Listed | — None | Mahjong · Tile Match · Untimed<br><sub>Daily (Easy/Classic/Expert) + 36 layouts</sub> | 4 min | 🟡 Contact | 2026-12-17 |
@@ -147,7 +147,7 @@ Each title opens the original game. The smaller text under the mechanics shows d
 | [**Magnitudle**](<https://www.magnitudle.net/>) | ✅ Listed | — None | Visual Estimation · Scale · Untimed<br><sub>Daily + Weigh It Up + Archive</sub> | 3 min | 🟢 Submitted | 2026-12-17 |
 | [**Make Room**](<https://rigged.today/make-room>) | ✅ Listed | — None | Spatial Logic · Grid Path · Untimed<br><sub>Daily 3 rooms + 60s Rush Hour</sub> | 2 min | 🟢 Submitted | 2026-12-16 |
 | [**MangoFun Daily Nonogram**](<https://mangofunplay.com/daily-nonogram/>) | ✅ Listed | — None | Nonogram · Logic Grid · Untimed<br><sub>Free daily</sub> | 4 min | 🟡 Contact | 2026-12-16 |
-| [**Mergesaw**](<https://mergesaw.com/>) | ✅ Listed | — None | Tile Swap · Visual Jigsaw · Timed<br><sub>Free daily</sub> | 3 min | ⚪ Unrecorded | 2026-12-16 |
+| [**Mergesaw**](<https://mergesaw.com/>) | ✅ Listed | — None | Tile Swap · Visual Jigsaw · Timed<br><sub>Free daily</sub> | 3 min | 🟢 Submitted | 2026-12-16 |
 | [**Morse Relay**](<https://www.blackravenai.com/apps/circuit-quest/morse/relay/>) | ✅ Listed | — None | Morse Code · Audio / Visual · Untimed<br><sub>Free daily (00:00 UTC) + Custom friend links · separate app optional</sub> | 2 min | 🟢 Submitted | 2026-12-24 |
 | [**Puffer Party**](<https://pufferparty.io/>) | ✅ Listed | — None | Tile Match · Layered Board · Untimed<br><sub>Daily board + 120 Free Play levels</sub> | 4 min | 🟡 Contact | 2026-12-17 |
 | [**Queens Mini**](<https://zyntraapps.org/queens-puzzle-how-to-play.html#mini>) | ✅ Listed | — None | 5×5 and 6×6 · Logic · Untimed<br><sub>Free daily pair · separate mobile app</sub> | 4 min | 🟢 Submitted | 2026-12-19 |
@@ -158,14 +158,14 @@ Each title opens the original game. The smaller text under the mechanics shows d
 | [**Spider Solitaire World**](<https://spidersolitaireworld.com/>) | ✅ Listed | — None | Solitaire · Card Strategy · Untimed<br><sub>Daily Deal + 1/2/4 Suits + Challenges</sub> | 5 min | 🟢 Submitted | 2026-12-17 |
 | [**Squint**](<https://squintdaily.com/>) | ✅ Listed | — None | Visual Memory · Spot Differences · 30-second view<br><sub>Free daily + Archive, Practice & Party mode</sub> | 2 min | 🟡 Contact | 2026-12-24 |
 | [**Star Hunt**](<https://azquanax.com/play/stars/>) | ✅ Listed | — None | Spot Differences · Visual Logic · Untimed<br><sub>Free daily (00:00 UTC) + Practice skies, Text mode & Friend maker (EN/KO)</sub> | 1 min | 🟢 Submitted | 2026-12-24 |
-| [**Strange Company**](<https://strangecompany.app/>) | ✅ Listed | — None | Category Grouping · Picture Clues · Untimed<br><sub>Daily free + Archive</sub> | 4 min | ⚪ Unrecorded | 2026-12-17 |
+| [**Strange Company**](<https://strangecompany.app/>) | ✅ Listed | — None | Category Grouping · Picture Clues · Untimed<br><sub>Daily free + Archive</sub> | 4 min | 🟢 Submitted | 2026-12-17 |
 | [**Sudoku Challenges Daily Sudoku**](<https://sudokuchallenges.com/daily-sudoku/>) | ✅ Listed | — None | Sudoku · Logic Grid · Stopwatch<br><sub>Free daily (guest play) + 30-day Archive & Multiplayer Race</sub> | 5 min | 🟡 Contact | 2026-12-24 |
 | [**Sudoku Slate**](<https://sudokuslate.com/daily>) | ✅ Listed | — None | Sudoku · Logic Grid · Untimed<br><sub>Daily + Completion Calendar + Print</sub> | 5 min | 🟡 Contact | 2026-12-17 |
 | [**Tenpai.gg Daily Riichi Puzzle**](<https://tenpai.gg/puzzles#daily>) | ✅ Listed | — None | Mahjong · Strategy · Untimed<br><sub>Free daily</sub> | 2 min | 🟡 Contact | 2026-12-16 |
 | [**The Last Elevator — Signal 13 Daily**](<https://thelastelevator.games/#daily>) | ✅ Listed | — None | Rule Deduction · Spot Anomaly · Untimed<br><sub>Free daily + Classic, Drill, Nightmare (6s timer) & Friend Challenges</sub> | 3 min | 🟡 Contact | 2026-12-24 |
 | [**Tide Choir**](<https://duemello.com/games/tide-choir/#daily>) | ✅ Listed | — None | Spatial Logic · Toggle Path · Untimed<br><sub>Daily Reef + 120 Voyage levels</sub> | 3 min | 🟡 Contact | 2026-12-17 |
-| [**Tippy Salvage**](<https://tippysalvage.com/?daily=today>) | ✅ Listed | — None | Physics Balance · Timed · Spatial Logic<br><sub>Daily + Duel mode (desktop recommended)</sub> | 1 min | 🟡 Contact | 2026-12-17 |
-| [**Verdict**](<https://verdictpuzzle.com/play>) | ✅ Listed | — None | Logic Grid · Mystery Deduction · Untimed<br><sub>3 free daily cases (Archive & Cold Case Pro optional)</sub> | 5 min | 🟡 Contact | 2026-12-24 |
+| [**Tippy Salvage**](<https://tippysalvage.com/?daily=today>) | ✅ Listed | — None | Physics Balance · Timed · Spatial Logic<br><sub>Daily + Duel mode (desktop recommended)</sub> | 1 min | 🟢 Submitted | 2026-12-17 |
+| [**Verdict**](<https://verdictpuzzle.com/play>) | ✅ Listed | — None | Logic Grid · Mystery Deduction · Untimed<br><sub>3 free daily cases (Archive & Cold Case Pro optional)</sub> | 5 min | 🟢 Submitted | 2026-12-24 |
 | [**Yarn Trail Daily**](<https://budget.pavomi.com/play/yarn-daily>) | ✅ Listed | — None | Path planning · Tile coverage · Untimed<br><sub>Daily + bonus gardens · optional paid printables</sub> | 3 min | 🟢 Submitted | 2026-12-20 |
 
 [↑ Back to categories](#browse-by-category)
@@ -197,9 +197,9 @@ These older shared-platform games are tracked separately because the current [ed
 | :--- | :---: | :---: | :--- | :---: | :--- | :---: |
 | [**Cala Xispa Daily**](<https://taller-ri.bgkd2xmk45.chatgpt.site/daily/>) | ⚠️ Listed | — None | Spatial logic · Route planning · Untimed<br><sub>Free daily · resets 00:00 UTC; replay same puzzle</sub> | 2 min | 🟡 Contact | 2026-12-23 |
 | [**Claim Ticket 49**](<https://claim-ticket-49.stefan1995.chatgpt.site/>) | ⚠️ Listed | — None | Deduction · Co-op Optional · Untimed<br><sub>Solo or 2-player co-op daily</sub> | 3 min | 🟢 Submitted | 2026-12-17 |
-| [**Colorloom**](<https://www.spawn.co/@connor/colorloom>) | ⚠️ Listed | — None | Color mixing · Rotation · Layering<br><sub>Past puzzles and a local print collection</sub> | 2 min | 🟡 Contact | 2026-12-18 |
+| [**Colorloom**](<https://www.spawn.co/@connor/colorloom>) | ⚠️ Listed | — None | Color mixing · Rotation · Layering<br><sub>Past puzzles and a local print collection</sub> | 2 min | 🟢 Submitted | 2026-12-18 |
 | [**Daily Pirate Code**](<https://papertrailquest.evgenss79.chatgpt.site/daily-pirate-code?src=puzzlday>) | ⚠️ Listed | — None | Arithmetic · Deduction · Untimed<br><sub>Daily with hints · separate paid printable</sub> | 2 min | 🟡 Contact | 2026-12-20 |
-| [**Finik’s Daily Clue**](<https://kot-i-lot.goldenkookaburra256.chatgpt.site/finik?lang=en>) | ⚠️ Listed | — None | Deduction · Multiple choice · Untimed<br><sub>Daily + previous mysteries · seven-case collection</sub> | 1 min | ⚪ Unrecorded | 2026-12-22 |
+| [**Finik’s Daily Clue**](<https://kot-i-lot.goldenkookaburra256.chatgpt.site/finik?lang=en>) | ⚠️ Listed | — None | Deduction · Multiple choice · Untimed<br><sub>Daily + previous mysteries · seven-case collection</sub> | 1 min | 🟢 Submitted | 2026-12-22 |
 | [**Force Quit: Daily Five**](<https://project-play-sj.pages.dev/challenge>) | ⚠️ Listed | — None | Grid strategy · Perfect-play deduction · Untimed<br><sub>Free daily + practice · resets midnight KST</sub> | 3 min | 🟢 Submitted | 2026-12-22 |
 | [**Ghost Orchard**](<https://ghost-orchard-play.pages.dev/>) | ⚠️ Listed | — None | Path planning · Memory · Untimed<br><sub>Daily + practice</sub> | 3 min | 🟡 Contact | 2026-12-19 |
 | [**Paper Tides: Daily Tide**](<https://paper-tides-lanterns.jocund-mesa-0466.chatgpt.site/#daily>) | ⚠️ Listed | — None | Route Logic · 4x4 Grid · Untimed<br><sub>Daily Tide + 8 free voyages (offline pack optional)</sub> | 2 min | 🟢 Submitted | 2026-12-17 |
@@ -208,13 +208,13 @@ These older shared-platform games are tracked separately because the current [ed
 | [**Seed Carousel**](<https://seed-carousel-daily.amanitakz.chatgpt.site/>) | ⚠️ Listed | — None | Rotation · Sequencing · Untimed<br><sub>Daily + practice</sub> | 2 min | 🟡 Contact | 2026-12-19 |
 | [**The Keeper's Code**](<https://funappsworld.github.io/pocket-field-tools/open-the-scroll/deduction/?via=puzzlday>) | ⚠️ Listed | — None | Code Deduction · Logic Clues · Untimed<br><sub>Daily + 18 extra cases</sub> | 4 min | 🟢 Submitted | 2026-12-17 |
 | [**Tidechime Isles**](<https://www.playdrop.ai/@olivier/tidechime-isles>) | ⚠️ Listed | — None | Turn-Based Strategy · Spatial Logic · Untimed<br><sub>Daily + shareable chart codes</sub> | 3 min | 🟢 Submitted | 2026-12-17 |
-| [**Which Pier Is Ours?**](<https://frostquay.dwightkw16.chatgpt.site/?daily=1>) | ⚠️ Listed | — None | Ordering · Deduction · Untimed<br><sub>Daily + shuffled puzzles · separate paid mystery</sub> | 2 min | 🟡 Contact | 2026-12-20 |
+| [**Which Pier Is Ours?**](<https://frostquay.dwightkw16.chatgpt.site/?daily=1>) | ⚠️ Listed | — None | Ordering · Deduction · Untimed<br><sub>Daily + shuffled puzzles · separate paid mystery</sub> | 2 min | 🟢 Submitted | 2026-12-20 |
 
 </details>
 
 ## Contributing
 
-Please read [CONTRIBUTING.md](CONTRIBUTING.md) and Puzzlday's [submission and review criteria](https://puzzlday.com/submit).
+Check [submission progress and recorded review reasons](SUBMISSIONS.md) or subscribe to [the public update thread](https://github.com/Haizhilingyu/awesome-daily-puzzle-games/issues/2). Please read [CONTRIBUTING.md](CONTRIBUTING.md) and Puzzlday's [submission and review criteria](https://puzzlday.com/submit).
 
 New game submissions are currently paused on Puzzlday while the editor processes the existing queue. Please do not duplicate earlier submissions or use GitHub to bypass the pause. For broken links and material rule changes in public listings, use the [report issue](https://github.com/Haizhilingyu/awesome-daily-puzzle-games/issues/new/choose) form. Public, eligible new games are added to this list only after editor review.
 
