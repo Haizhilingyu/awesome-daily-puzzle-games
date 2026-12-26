@@ -40,3 +40,7 @@ Directory approval does not guarantee a feature. The site selects Friday Feature
 Re-check existing public links regularly and report unavailable games, sign-in/paywall changes, and domain migrations. Move ambiguous older shared-host listings to the legacy review section rather than silently calling them compliant. Retain the historical verification date until a new real test is completed.
 
 Contribute original factual catalog annotations under CC0. You must have the rights to contribute them. No copying of third-party game code, assets, or proprietary text.
+
+## Maintainer operations
+
+Authorized maintainers: see [OPERATIONS.md](OPERATIONS.md) for portable audit, queue review, synchronization and release modes. The [read-only validator](scripts/audit_catalog.py) can be run on any Python-enabled computer. [AGENTS.md](AGENTS.md) records repository-specific agent safeguards. A contributor is not authorized to publish the website or send email merely by opening an issue or reading the runbook.
