@@ -8,7 +8,7 @@ New submissions are temporarily paused while the existing queue is reviewed. Do 
 
 ## Review a game
 
-Maintainers use a single issue per unique public game. Check the README, legacy section, and existing issues before starting. Record the official URL (including meaningful query parameters), title, category, and source: community submission, confirmed editorial discovery, or unknown historical origin. Store only public facts and a public reference when available, never private correspondence or sender details.
+Maintainers use a single issue per unique public game. Check the README, legacy section, and existing issues before starting. Record the official URL (including meaningful query parameters), title, category, and source: community submission, community contact (initial origin not proven), confirmed editorial discovery, or unknown historical origin. Match the origin key in the README. Store only public facts and a public reference when available, never private correspondence or sender details.
 
 Mandatory eligibility checks:
 
@@ -19,13 +19,13 @@ Mandatory eligibility checks:
 
 Record progress and evidence in the issue (suggested labels: `submitted`, `discovered`, `reviewing`, `accepted`, `rejected`, `broken`). A new title stays off the README until the eligibility checks pass. If it fails, record a neutral reason; do not link or publicize private games.
 
-For approved games, add an alphabetically sorted item under the appropriate README category, using:
+For approved games, add one alphabetically sorted table row under the appropriate README category, using:
 
 ```md
-- [Game name](https://official.example/game) - Mechanics; estimated play time. Free daily scope and optional modes. **Origin:** Editorial discovery. **Site checked:** YYYY-MM-DD.
+| [**Game name**](<https://official.example/game>) | Mechanics<br><sub>Free daily scope; optional modes</sub> | 3 min | 🔵 Discovered | YYYY-MM-DD |
 ```
 
-Use actual estimates, dates, and official links. Preserve meaningful URL parameters and creator-provided referral details. Explain changes to the catalog in the commit message. Verify that the live site listing and README match when the site is published; do not count a draft as live. Close a review issue after the outcome is recorded. The live Puzzlday site remains subject to its own publication and approval process.
+Use actual estimates, dates, origin and official links. Use the origin labels 🟢 Submitted, 🟡 Contact, 🔵 Discovered, or ⚪ Unrecorded exactly as defined in README. Recompute the category and origin totals in the Browse by category table; keep legacy entries inside the collapsed review section. Escape any vertical bars in game text with a backslash. Preserve meaningful URL parameters and creator-provided referral details. Explain changes to the catalog in the commit message. Verify that the live site listing and README match when the site is published; do not count a draft as live. Close a review issue after the outcome is recorded. The live Puzzlday site remains subject to its own publication and approval process.
 
 ## Featured picks
 
