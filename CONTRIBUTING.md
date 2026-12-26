@@ -1,0 +1,38 @@
+# Contributing
+
+Puzzlday is an independent directory of daily browser puzzles. This repository records published games, their origins where known, and editorial review decisions. Read the live [submission policy](https://puzzlday.com/submit) for the current rules.
+
+## Intake status
+
+New submissions are temporarily paused while the existing queue is reviewed. Do not send repeat submissions or open new game-suggestion issues while intake is paused. You can still report a broken link or a material rule change in an existing public listing. Unpublished emails, personal information, and private or invite-only play links must stay out of this public repository.
+
+## Review a game
+
+Maintainers use a single issue per unique public game. Check the README, legacy section, and existing issues before starting. Record the official URL (including meaningful query parameters), title, category, and source: community submission, confirmed editorial discovery, or unknown historical origin. Store only public facts and a public reference when available, never private correspondence or sender details.
+
+Mandatory eligibility checks:
+
+- Original creator's independent HTTPS custom domain; not a clone, mirror, forced download, or shared-platform-only link.
+- Today's shared challenge can be played through to a result as a guest without payment or an account.
+- A genuine scheduled daily reset and understandable, verifiable game rules.
+- Complete guest playtest in the cloud browser; check loading, mobile usability, overlays and redirects. State the actual test scope and date. Do not claim phone/touch or mobile verification if it wasn't done.
+
+Record progress and evidence in the issue (suggested labels: `submitted`, `discovered`, `reviewing`, `accepted`, `rejected`, `broken`). A new title stays off the README until the eligibility checks pass. If it fails, record a neutral reason; do not link or publicize private games.
+
+For approved games, add an alphabetically sorted item under the appropriate README category, using:
+
+```md
+- [Game name](https://official.example/game) - Mechanics; estimated play time. Free daily scope and optional modes. **Origin:** Editorial discovery. **Site checked:** YYYY-MM-DD.
+```
+
+Use actual estimates, dates, and official links. Preserve meaningful URL parameters and creator-provided referral details. Explain changes to the catalog in the commit message. Verify that the live site listing and README match when the site is published; do not count a draft as live. Close a review issue after the outcome is recorded. The live Puzzlday site remains subject to its own publication and approval process.
+
+## Featured picks
+
+Directory approval does not guarantee a feature. The site selects Friday Featured Picks using its published six-factor scorecard, with a minimum 8.0/10 for featured treatment. No paid placements or rankings. Do not advertise a game as featured before it is actually selected.
+
+## Maintenance
+
+Re-check existing public links regularly and report unavailable games, sign-in/paywall changes, and domain migrations. Move ambiguous older shared-host listings to the legacy review section rather than silently calling them compliant. Retain the historical verification date until a new real test is completed.
+
+Contribute original factual catalog annotations under CC0. You must have the rights to contribute them. No copying of third-party game code, assets, or proprietary text.
