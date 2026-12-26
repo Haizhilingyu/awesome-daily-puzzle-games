@@ -64,6 +64,7 @@ The CLI consumes the user's available Codex allowance or configured API billing.
 | AUDIT | Read local Git, public site and authorized metadata. Report only. | Safe on any computer; default; may run while intake paused |
 | SYNC | Reconcile already documented decisions/publication; update tracker and catalog; announce material verified change to issue #2 if authorized. | One designated writer; no new review or site changes; allowed while intake paused |
 | REVIEW | For a selected, eligible public candidate, investigate and complete guest-browser playtest, record factual evidence and review proposal. | Only when owner permits review; neither approval nor publication is automatic |
+| HANDOFF | Reviewer records a reproducible observation as a deduplicated engine issue or evidence note via restricted authorized MCP. | Explicitly authorized issue-only scope; see [GLM_HANDOFF.md](GLM_HANDOFF.md); no site write |
 | RELEASE | Apply an approved site change through the engine, preview, check, publish if explicitly authorized, verify live, reconcile GitHub. | One designated publisher; only when intake or the specific change is authorized |
 | REPLY | Draft or send the factual outcome via engine inbox when separately authorized and supported. | After actual decision; no promises of inclusion or unverified action |
 
