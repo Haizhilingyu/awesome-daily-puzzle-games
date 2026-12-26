@@ -22,10 +22,10 @@ Record progress and evidence in the issue (suggested labels: `submitted`, `disco
 For approved games, add one alphabetically sorted table row under the appropriate README category, using:
 
 ```md
-| [**Game name**](<https://official.example/game>) | Mechanics<br><sub>Free daily scope; optional modes</sub> | 3 min | 🔵 Discovered | YYYY-MM-DD |
+| [**Game name**](<https://official.example/game>) | ✅ Listed | — None | Mechanics<br><sub>Free daily scope; optional modes</sub> | 3 min | 🔵 Discovered | YYYY-MM-DD |
 ```
 
-Use actual estimates, dates, origin and official links. Use the origin labels 🟢 Submitted, 🟡 Contact, 🔵 Discovered, or ⚪ Unrecorded exactly as defined in README. Recompute the category and origin totals in the Browse by category table; keep legacy entries inside the collapsed review section. Escape any vertical bars in game text with a backslash. Preserve meaningful URL parameters and creator-provided referral details. Explain changes to the catalog in the commit message. Verify that the live site listing and README match when the site is published; do not count a draft as live. Close a review issue after the outcome is recorded. The live Puzzlday site remains subject to its own publication and approval process.
+Use actual estimates, dates, origin and official links. Use the origin labels 🟢 Submitted, 🟡 Contact, 🔵 Discovered, or ⚪ Unrecorded exactly as defined in README. Recompute the category, standalone detail page, and origin totals in the Browse by category table. Verify the Puzzlday status against its live board, and use ✅ Listed only when present there; use ⚠️ Listed for live legacy entries or ❌ Not listed if a recorded historical game is no longer listed. Only link a published, successful individual `/games/...` review in the Detail page column; a comparison guide, category hub, preview drawer, or unpublished draft does not count. Use — None when no individual live review is found; keep legacy entries inside the collapsed review section. Escape any vertical bars in game text with a backslash. Preserve meaningful URL parameters and creator-provided referral details. Explain changes to the catalog in the commit message. Verify that the live site listing and README match when the site is published; do not count a draft as live. Close a review issue after the outcome is recorded. The live Puzzlday site remains subject to its own publication and approval process.
 
 ## Featured picks
 
