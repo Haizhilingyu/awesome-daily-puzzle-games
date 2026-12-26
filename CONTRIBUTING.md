@@ -4,7 +4,7 @@ Puzzlday is an independent directory of daily browser puzzles. This repository r
 
 ## Intake status
 
-New submissions are temporarily paused while the existing queue is reviewed. Do not send repeat submissions or open new game-suggestion issues while intake is paused. You can still report a broken link or a material rule change in an existing public listing. Unpublished emails, personal information, and private or invite-only play links must stay out of this public repository.
+New submissions are temporarily paused while the existing queue is reviewed. Check [SUBMISSIONS.md](SUBMISSIONS.md) for public progress and subscribe to [issue #2](https://github.com/Haizhilingyu/awesome-daily-puzzle-games/issues/2) for material status updates. Do not send repeat submissions or open new game-suggestion issues while intake is paused. You can still report a broken link or a material rule change in an existing public listing. Unpublished emails, personal information, and private or invite-only play links must stay out of this public repository.
 
 ## Review a game
 
@@ -26,6 +26,10 @@ For approved games, add one alphabetically sorted table row under the appropriat
 ```
 
 Use actual estimates, dates, origin and official links. Use the origin labels 🟢 Submitted, 🟡 Contact, 🔵 Discovered, or ⚪ Unrecorded exactly as defined in README. Recompute the category, standalone detail page, and origin totals in the Browse by category table. Verify the Puzzlday status against its live board, and use ✅ Listed only when present there; use ⚠️ Listed for live legacy entries or ❌ Not listed if a recorded historical game is no longer listed. Only link a published, successful individual `/games/...` review in the Detail page column; a comparison guide, category hub, preview drawer, or unpublished draft does not count. Use — None when no individual live review is found; keep legacy entries inside the collapsed review section. Escape any vertical bars in game text with a backslash. Preserve meaningful URL parameters and creator-provided referral details. Explain changes to the catalog in the commit message. Verify that the live site listing and README match when the site is published; do not count a draft as live. Close a review issue after the outcome is recorded. The live Puzzlday site remains subject to its own publication and approval process.
+
+## Maintain the public submission tracker
+
+Keep [SUBMISSIONS.md](SUBMISSIONS.md) synchronized with actual editorial outcomes and live catalog publication. Deduplicate the same public game; treat different games with the same name separately. Acknowledged mail or optional featured-review materials are not a listing decision. Use Queued, Needs information or re-test, Not listed, and Listed as defined in the tracker. Record neutral, concise reasons grounded in actual editorial replies or documented playtests; do not infer a rejection from silence or a draft. Do not publish private correspondence, sender contact details, non-public links, or withdrawn submissions. Verify a public game page before writing an unlisted record; identify nonlisted games by plain code-form public domain/path rather than promotional hyperlinks. Update totals and the last reconciliation date. When a substantive status changes, post one concise update on [the subscription issue](https://github.com/Haizhilingyu/awesome-daily-puzzle-games/issues/2) after the tracker commit is verified. Do not solicit new submissions while intake remains paused.
 
 ## Featured picks
 
