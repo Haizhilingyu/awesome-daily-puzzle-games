@@ -1,6 +1,6 @@
 # Puzzlday repository operator instructions
 
-This repository is the **editorial catalog and public progress tracker**, not a game development repository. Read [OPERATIONS.md](OPERATIONS.md) and [CONTRIBUTING.md](CONTRIBUTING.md) before maintaining it.
+This repository is the **editorial catalog and public progress tracker**, not a game development repository. Read [OPERATIONS.md](OPERATIONS.md) and [CONTRIBUTING.md](CONTRIBUTING.md) before maintaining it. When collaborating with the Orca/Pi GLM reviewer, also read [GLM_HANDOFF.md](GLM_HANDOFF.md). HANDOFF mode permits only an owner-authorized, factual issue submission/note; the reviewer does not obtain production write authority.
 
 ## Default mode: audit only
 
