@@ -5,7 +5,7 @@ Discover a new puzzle every day. A curated directory of free browser games maint
 [**Play today's puzzles ↗**](https://puzzlday.com/) · [**Submission tracker**](SUBMISSIONS.md) · [🔔 Follow submission updates](https://github.com/Haizhilingyu/awesome-daily-puzzle-games/issues/2) · [Editorial policy](https://puzzlday.com/about) · [Report a listing problem](https://github.com/Haizhilingyu/awesome-daily-puzzle-games/issues/new/choose)
 
 **116** catalog games · **18** legacy listings awaiting review · **134** links total  
-Last synchronized: **December 26, 2026**
+Last synchronized: **December 27, 2026**
 
 **Website coverage:** All 134 repository games are currently listed on the live Puzzlday board. **4** have a published standalone game review; **130** are board-only. The site itself lists 135 games and has five standalone reviews, including the restricted-access title excluded here.
 
@@ -102,7 +102,7 @@ Each title opens the original game. The smaller text under the mechanics shows d
 | [**Anthropeum Game**](<https://www.anthropeum.games/>) | ✅ Listed | — None | Artifact Pin · History Era · Untimed<br><sub>Daily + Unlimited Practice + Archive</sub> | 5 min | ⚪ Unrecorded | 2026-12-17 |
 | [**China Provinces Map Quiz**](<https://thecantonesecook.com/china-provinces-map-quiz/>) | ✅ Listed | — None | Map Pin · China Geography · Untimed<br><sub>Free daily + Learn Atlas, Type Recall & Study Drills</sub> | 3 min | 🟡 Contact | 2026-12-24 |
 | [**Daily CityPin**](<https://www.impostergames.io/citypin/citypin-daily.html>) | ✅ Listed | — None | Map Pin · City Trivia · Timed<br><sub>Free daily</sub> | 4 min | 🟢 Submitted | 2026-12-16 |
-| [**Farflung**](<https://farflung.game/>) | ✅ Listed | [✅ Review](<https://puzzlday.com/games/farflung>) | Map Pin · Rare-Answer · Optional timer<br><sub>Daily + Unlimited, Survival, Links & 3x3 Grid</sub> | 3 min | ⚪ Unrecorded | 2026-12-17 |
+| [**Farflung**](<https://farflung.game/>) | ✅ Listed | [✅ Review](<https://puzzlday.com/games/farflung>) | Map Pin · Rare-Answer · Optional timer<br><sub>Daily + practice, Learn Countries & Learn US States</sub> | 3 min | ⚪ Unrecorded | 2026-12-17 |
 | [**Flagzy Combo**](<https://flagzy.io/combo>) | ✅ Listed | — None | 3-Clue Country · Timed · World Geography<br><sub>Free daily (00:00 UTC) + Endless Rescue</sub> | 2 min | 🟡 Contact | 2026-12-24 |
 | [**Globle**](<https://globle-game.com/>) | ✅ Listed | — None | 3D Globe · Proximity Heat · Untimed<br><sub>Practice mode</sub> | 3 min | ⚪ Unrecorded | 2026-12-16 |
 | [**MapIt**](<https://www.puzzlitapp.com/game/MapIt>) | ✅ Listed | — None | 3D Globe · Map Pin · Untimed<br><sub>Free daily</sub> | 2 min | ⚪ Unrecorded | 2026-12-17 |
