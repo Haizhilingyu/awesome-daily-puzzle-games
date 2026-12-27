@@ -6,15 +6,15 @@ Track a game you suggested for [Puzzlday](https://puzzlday.com/). This page reco
 
 **New submissions are temporarily paused.** Existing submissions remain on file; please do not submit again through GitHub. There is no promised review date or guarantee of listing.
 
-Last reconciliation: **December 26, 2026**. Find your game by name or public domain using your browser's Find feature.
+Last reconciliation: **December 27, 2026**. Find your game by name or public domain using your browser's Find feature.
 
 | Status | Count | Meaning |
 | :--- | ---: | :--- |
-| [🕒 Queued](#queued) | **69** | Recorded; eligibility review or editorial rotation pending. |
+| [🕒 Queued](#queued) | **71** | Recorded; eligibility review or editorial rotation pending. |
 | [🟡 Needs information or re-test](#needs-information-or-re-test) | **8** | A specific check or clarification is outstanding. |
 | [⚪ Not listed](#not-listed) | **39** | A prior editorial decision found it did not meet a listing criterion or was not selected. |
 | [✅ Listed](#listed) | **115** | On the live board with a documented community submission or related contact. |
-| **Public tracker total** | **231** | Deduplicated public game records, not a count of emails. |
+| **Public tracker total** | **233** | Deduplicated public game records, not a count of emails. |
 
 Only publicly accessible game identifiers and neutral status summaries are shown. Private or withdrawn submissions, unverifiable public links, and ambiguous requests are not published. No sender details or email text appear here. A historical decision is not a claim about today's game; pending games have not all been freshly playtested, and HTTP accessibility does not establish eligibility. A listed game may be directory-only without a standalone review. Legacy listings remain live but require policy reconciliation.
 
@@ -46,6 +46,7 @@ Only publicly accessible game identifiers and neutral status summaries are shown
 | **GEOCHAMP** | `take5games.com/geochamp` | Daily reset, free guest completion and current eligibility checks pending. | 2026-12-20 |
 | **Guess the Room** | `dish.nyc/play` | Standard eligibility review pending; optional materials requested for featured consideration. | 2026-12-24 |
 | **Gummy Snap Daily Box** | `blockpuzzletorture.space/gummy-snap` | Daily reset, free guest completion and current eligibility checks pending. | 2026-12-20 |
+| **Half a Second Early** | `half-a-second-early-005.luckynadia.chatgpt.site` | Intake paused; awaiting editorial eligibility review. Current hosting eligibility also needs review. | 2026-12-27 |
 | **Homeward** | `rariloop.com` | Intake paused; awaiting editorial eligibility review. | 2026-12-25 |
 | **JONGG** | `jongg.app/puzzles/today` | Standard eligibility review pending; optional materials requested for featured consideration. | 2026-12-24 |
 | **Key Signature Game** | `copysprig.com/key-signature-game` | Intake paused; awaiting editorial eligibility review. | 2026-12-25 |
@@ -91,6 +92,7 @@ Only publicly accessible game identifiers and neutral status summaries are shown
 | **Wharf Words** | `quoteweft.deed.page/daily.html` | Daily reset, free guest completion and current eligibility checks pending. Current hosting eligibility also needs review. | 2026-12-20 |
 | **Wordflation** | `wordflation.com` | Daily reset, free guest completion and current eligibility checks pending. | 2026-12-20 |
 | **Wordillion** | `wordillion.io` | Standard eligibility review pending; optional materials requested for featured consideration. | 2026-12-24 |
+| **Wurdella Odd Word Out** | `www.wurdella.com/odd-word-out` | Intake paused; awaiting editorial eligibility review. | 2026-12-26 |
 
 [↑ Back to status summary](#puzzlday-submission-tracker)
 
