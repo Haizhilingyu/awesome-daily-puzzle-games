@@ -6,15 +6,15 @@ Track a game you suggested for [Puzzlday](https://puzzlday.com/). This page reco
 
 **New submissions are temporarily paused.** Existing submissions remain on file; please do not submit again through GitHub. There is no promised review date or guarantee of listing.
 
-Last reconciliation: **December 27, 2026**. Find your game by name or public domain using your browser's Find feature.
+Last reconciliation: **December 28, 2026**. Find your game by name or public domain using your browser's Find feature.
 
 | Status | Count | Meaning |
 | :--- | ---: | :--- |
-| [🕒 Queued](#queued) | **71** | Recorded; eligibility review or editorial rotation pending. |
+| [🕒 Queued](#queued) | **72** | Recorded; eligibility review or editorial rotation pending. |
 | [🟡 Needs information or re-test](#needs-information-or-re-test) | **8** | A specific check or clarification is outstanding. |
 | [⚪ Not listed](#not-listed) | **39** | A prior editorial decision found it did not meet a listing criterion or was not selected. |
 | [✅ Listed](#listed) | **115** | On the live board with a documented community submission or related contact. |
-| **Public tracker total** | **233** | Deduplicated public game records, not a count of emails. |
+| **Public tracker total** | **234** | Deduplicated public game records, not a count of emails. |
 
 Only publicly accessible game identifiers and neutral status summaries are shown. Private or withdrawn submissions, unverifiable public links, and ambiguous requests are not published. No sender details or email text appear here. A historical decision is not a claim about today's game; pending games have not all been freshly playtested, and HTTP accessibility does not establish eligibility. A listed game may be directory-only without a standalone review. Legacy listings remain live but require policy reconciliation.
 
@@ -55,6 +55,7 @@ Only publicly accessible game identifiers and neutral status summaries are shown
 | **Krillion Lab** | `krillionlab.com` | Daily reset, free guest completion and current eligibility checks pending. | 2026-12-20 |
 | **Lantern Parcels** | `littlepause.games/play/lantern-parcels` | Daily reset, free guest completion and current eligibility checks pending. | 2026-12-19 |
 | **Mano a mano** | `manoamano.tervianhq.com/` | Daily reset, free guest completion and current eligibility checks pending. | 2026-12-19 |
+| **MapSlip** | `playmapslip.com` | Submission recorded during intake pause; eligibility review pending. | 2026-12-28 |
 | **Miles Away** | `milesaway.world` | Daily reset, free guest completion and current eligibility checks pending. | 2026-12-19 |
 | **Mosaiku Daily Sudoku** | `mosaiku.app/daily` | Daily reset, free guest completion and current eligibility checks pending. | 2026-12-20 |
 | **NBA Krillion** | `nbakrillion.org` | Receipt acknowledged; editorial eligibility decision not yet recorded. | 2026-12-21 |
