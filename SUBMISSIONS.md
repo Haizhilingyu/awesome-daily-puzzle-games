@@ -6,7 +6,7 @@ Track a game you suggested for [Puzzlday](https://puzzlday.com/). This page reco
 
 **New submissions are temporarily paused.** Existing submissions remain on file; please do not submit again through GitHub. There is no promised review date or guarantee of listing.
 
-Last reconciliation: **December 28, 2026**. Find your game by name or public domain using your browser's Find feature.
+Last reconciliation: **December 29, 2026**. Find your game by name or public domain using your browser's Find feature.
 
 | Status | Count | Meaning |
 | :--- | ---: | :--- |
@@ -46,7 +46,7 @@ Only publicly accessible game identifiers and neutral status summaries are shown
 | **GEOCHAMP** | `take5games.com/geochamp` | Daily reset, free guest completion and current eligibility checks pending. | 2026-12-20 |
 | **Guess the Room** | `dish.nyc/play` | Standard eligibility review pending; optional materials requested for featured consideration. | 2026-12-24 |
 | **Gummy Snap Daily Box** | `blockpuzzletorture.space/gummy-snap` | Daily reset, free guest completion and current eligibility checks pending. | 2026-12-20 |
-| **Half a Second Early** | `half-a-second-early-005.luckynadia.chatgpt.site` | Intake paused; awaiting editorial eligibility review. Current hosting eligibility also needs review. | 2026-12-27 |
+| **Half a Second Early** | `half-a-second-early-005.luckynadia.chatgpt.site` | Intake paused; awaiting editorial eligibility review. Current hosting eligibility also needs review. | 2026-12-28 |
 | **Homeward** | `rariloop.com` | Intake paused; awaiting editorial eligibility review. | 2026-12-25 |
 | **JONGG** | `jongg.app/puzzles/today` | Standard eligibility review pending; optional materials requested for featured consideration. | 2026-12-24 |
 | **Key Signature Game** | `copysprig.com/key-signature-game` | Intake paused; awaiting editorial eligibility review. | 2026-12-25 |
@@ -93,7 +93,7 @@ Only publicly accessible game identifiers and neutral status summaries are shown
 | **Wharf Words** | `quoteweft.deed.page/daily.html` | Daily reset, free guest completion and current eligibility checks pending. Current hosting eligibility also needs review. | 2026-12-20 |
 | **Wordflation** | `wordflation.com` | Daily reset, free guest completion and current eligibility checks pending. | 2026-12-20 |
 | **Wordillion** | `wordillion.io` | Standard eligibility review pending; optional materials requested for featured consideration. | 2026-12-24 |
-| **Wurdella Odd Word Out** | `www.wurdella.com/odd-word-out` | Intake paused; awaiting editorial eligibility review. | 2026-12-26 |
+| **Wurdella Odd Word Out** | `www.wurdella.com/odd-word-out` | Intake paused; awaiting editorial eligibility review. | 2026-12-28 |
 
 [↑ Back to status summary](#puzzlday-submission-tracker)
 
@@ -209,7 +209,6 @@ Confirmed live on the Puzzlday board. A “contact only” marker means there is
 | **Glyphist** | `glyphist.io` | ✅ Listed · contact only | — None |
 | **Hearoglyphics** | `www.hearoglyphics.com/` | ✅ Listed · contact only | — None |
 | **Invention Atlas Daily Trail** | `inventionatlas.com/play/today/` | ✅ Listed · contact only | — None |
-| **Jinxed** | `jinxed.game` | ✅ Listed · contact only | — None |
 | **LEAST** | `leastgame.com` | ✅ Listed | — None |
 | **Letterburn** | `letterburn.io` | ✅ Listed | — None |
 | **Magnitudle** | `www.magnitudle.net` | ✅ Listed | — None |
@@ -238,6 +237,7 @@ Confirmed live on the Puzzlday board. A “contact only” marker means there is
 | **QuizBadger Daily Country** | `quizbadger.com/topics/geography-daily-country` | ✅ Listed · contact only | — None |
 | **RareDuel** | `rareduel.com` | ✅ Listed · contact only | — None |
 | **Rarulo – Daily Mountain** | `rarulo.com/daily-mountain` | ✅ Listed · contact only | — None |
+| **Rattled (formerly Jinxed)** | `rattled.io` | ✅ Listed · contact only | — None |
 | **Read the File** | `os.ivyleagueconsultant.com/read-the-file` | ✅ Listed | — None |
 | **Real or AI** | `pickpls.com/real-or-ai` | ✅ Listed · contact only | — None |
 | **Recall My Movie** | `recallmymovie.com/challenge` | ✅ Listed | — None |
