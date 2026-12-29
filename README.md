@@ -4,21 +4,21 @@ Discover a new puzzle every day. A curated directory of free browser games maint
 
 [**Play today's puzzles ↗**](https://puzzlday.com/) · [**Submission tracker**](SUBMISSIONS.md) · [🔔 Follow submission updates](https://github.com/Haizhilingyu/awesome-daily-puzzle-games/issues/2) · [Editorial policy](https://puzzlday.com/about) · [Report a listing problem](https://github.com/Haizhilingyu/awesome-daily-puzzle-games/issues/new/choose)
 
-**116** catalog games · **18** legacy listings awaiting review · **134** links total  
-Last synchronized: **December 27, 2026**
+**115** catalog games · **18** legacy listings awaiting review · **133** links total  
+Last synchronized: **December 29, 2026**
 
-**Website coverage:** All 134 repository games are currently listed on the live Puzzlday board. **4** have a published standalone game review; **130** are board-only. The site itself lists 135 games and has five standalone reviews, including the restricted-access title excluded here.
+**Website coverage:** All 133 repository games are currently listed on the live Puzzlday board. **4** have a published standalone game review; **129** are board-only. The site itself lists 133 games and has 5 standalone reviews, 4 linked from the catalog. Rattled is the current name and URL of the former Jinxed game.
 
 ## Browse by category
 
 | Category | Games | Details | 🟢 Submitted | 🟡 Contact | 🔵 Discovered | ⚪ Unrecorded |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| [🔤 Word Puzzles](#word-puzzles) | **16** | 0 | 8 | 4 | 0 | 4 |
+| [🔤 Word Puzzles](#word-puzzles) | **15** | 0 | 8 | 4 | 0 | 3 |
 | [🧠 Trivia and General Knowledge](#trivia-and-general-knowledge) | **39** | 2 | 17 | 15 | 0 | 7 |
 | [🌍 Geography and Maps](#geography-and-maps) | **19** | 1 | 5 | 9 | 0 | 5 |
 | [🧩 Grids and Logic](#grids-and-logic) | **42** | 1 | 19 | 20 | 0 | 3 |
 | [⏳ Legacy listings — review required](#legacy-listings-pending-review) | **18** | 0 | 13 | 5 | 0 | 0 |
-| **Total** | **134** | **4** | **62** | **53** | **0** | **19** |
+| **Total** | **133** | **4** | **62** | **53** | **0** | **18** |
 
 **Origin key:** 🟢 **Submitted** = explicit submission evidence · 🟡 **Contact** = related community correspondence; original source unconfirmed · 🔵 **Discovered** = documented editorial discovery (none confirmed yet) · ⚪ **Unrecorded** = historical origin unknown.
 
@@ -34,10 +34,10 @@ Each title opens the original game. The smaller text under the mechanics shows d
 | [**CrackTheQuote**](<https://crackthequote.com/>) | ✅ Listed | — None | Cryptogram · Cipher · Untimed<br><sub>Daily + Practice puzzles</sub> | 3 min | 🟢 Submitted | 2026-12-16 |
 | [**Emojizzle**](<https://emojizzle.com/>) | ✅ Listed | — None | Emoji Clues · Phrase Deduction · Untimed<br><sub>Free daily + Practice mode</sub> | 2 min | 🟢 Submitted | 2026-12-24 |
 | [**Hearoglyphics**](<https://www.hearoglyphics.com/?utm_source=puzzlday&utm_medium=referral&utm_campaign=directory_listings>) | ✅ Listed | — None | Rebus · Visual Wordplay · Untimed<br><sub>Daily free + Puzzle Archive</sub> | 3 min | 🟡 Contact | 2026-12-17 |
-| [**Jinxed**](<https://jinxed.game/>) | ✅ Listed | — None | Rare-Answer · Timed · Wordplay<br><sub>Daily + Past Editions + Party Rooms</sub> | 2 min | 🟡 Contact | 2026-12-17 |
 | [**LEAST**](<https://leastgame.com/>) | ✅ Listed | — None | 5-Letter Word · Rare-Answer · Live Crowd Count<br><sub>Daily round</sub> | 3 min | 🟢 Submitted | 2026-12-16 |
 | [**Letterburn**](<https://letterburn.io/>) | ✅ Listed | — None | Word Deduction · Letter Bank · Untimed<br><sub>Free daily + Past Puzzles (Continue as Guest)</sub> | 3 min | 🟢 Submitted | 2026-12-24 |
 | [**Outlier**](<https://playoutlier.com/>) | ✅ Listed | — None | Word Hunt · Rare-Answer · Untimed<br><sub>Daily round</sub> | 4 min | ⚪ Unrecorded | 2026-12-16 |
+| [**Rattled**](<https://rattled.io/>) | ✅ Listed | — None | Rare-Answer · Timed · Wordplay<br><sub>Daily + Past Editions + Party Rooms</sub> | 2 min | 🟡 Contact | 2026-12-27 |
 | [**SayBackwards Daily**](<https://saybackwards.com/daily/>) | ✅ Listed | — None | Audio Wordplay · Backwards Speech · Untimed<br><sub>Free daily (midnight UTC) + solo theme packs</sub> | 1 min | 🟢 Submitted | 2026-12-24 |
 | [**The Puzzle Club: Daily Word Search**](<https://wordsearchpuzzles.cc/daily>) | ✅ Listed | — None | Word Search · Themed Grid · Untimed<br><sub>Daily + Daily Mini + Archive + Print</sub> | 4 min | 🟡 Contact | 2026-12-17 |
 | [**Tie-In**](<https://playtiein.com/>) | ✅ Listed | — None | Word Association · Bridge Word · Untimed<br><sub>Free daily (5 rounds) + past answers</sub> | 3 min | 🟢 Submitted | 2026-12-24 |
@@ -45,7 +45,6 @@ Each title opens the original game. The smaller text under the mechanics shows d
 | [**TrioNine**](<https://trionine.day/>) | ✅ Listed | — None | Word groups · Deduction · Untimed<br><sub>Daily (100-puzzle cycle) + free unlimited practice</sub> | 2 min | 🟡 Contact | 2026-12-22 |
 | [**Waffle**](<https://wafflegame.net/>) | ✅ Listed | — None | Tile Swap · 5-Letter Word · Untimed<br><sub>Daily + Deluxe weekly</sub> | 3 min | ⚪ Unrecorded | 2026-12-16 |
 | [**WordJump**](<https://wordjump.fun/>) | ✅ Listed | — None | Word ladder · Letter substitution · Untimed<br><sub>Free daily + practice modes and archived walkthroughs</sub> | 2 min | 🟢 Submitted | 2026-12-23 |
-| [**Wordle**](<https://www.nytimes.com/games/wordle/index.html>) | ✅ Listed | — None | 5-Letter Word · Deduction · Untimed<br><sub>Daily free (archive paid)</sub> | 2 min | ⚪ Unrecorded | 2026-12-19 |
 
 [↑ Back to categories](#browse-by-category)
 
