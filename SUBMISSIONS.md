@@ -6,15 +6,15 @@ Track a game you suggested for [Puzzlday](https://puzzlday.com/). This page reco
 
 **New submissions are temporarily paused.** Existing submissions remain on file; please do not submit again through GitHub. There is no promised review date or guarantee of listing.
 
-Last reconciliation: **December 29, 2026**. Find your game by name or public domain using your browser's Find feature.
+Last reconciliation: **December 31, 2026**. Find your game by name or public domain using your browser's Find feature.
 
 | Status | Count | Meaning |
 | :--- | ---: | :--- |
-| [🕒 Queued](#queued) | **72** | Recorded; eligibility review or editorial rotation pending. |
+| [🕒 Queued](#queued) | **74** | Recorded; eligibility review or editorial rotation pending. |
 | [🟡 Needs information or re-test](#needs-information-or-re-test) | **8** | A specific check or clarification is outstanding. |
 | [⚪ Not listed](#not-listed) | **39** | A prior editorial decision found it did not meet a listing criterion or was not selected. |
 | [✅ Listed](#listed) | **115** | On the live board with a documented community submission or related contact. |
-| **Public tracker total** | **234** | Deduplicated public game records, not a count of emails. |
+| **Public tracker total** | **236** | Deduplicated public game records, not a count of emails. |
 
 Only publicly accessible game identifiers and neutral status summaries are shown. Private or withdrawn submissions, unverifiable public links, and ambiguous requests are not published. No sender details or email text appear here. A historical decision is not a claim about today's game; pending games have not all been freshly playtested, and HTTP accessibility does not establish eligibility. A listed game may be directory-only without a standalone review. Legacy listings remain live but require policy reconciliation.
 
@@ -38,6 +38,7 @@ Only publicly accessible game identifiers and neutral status summaries are shown
 | **Daily Number Trails** | `northline-books.netlify.app/daily-number-trails` | Daily reset, free guest completion and current eligibility checks pending. Current hosting eligibility also needs review. | 2026-12-20 |
 | **Daily Samurai Sudoku** | `www.samuraisudoku.net/en/games/samurai/daily` | Daily reset, free guest completion and current eligibility checks pending. | 2026-12-20 |
 | **Dartway** | `fiplay.app/games/dartway` | Intake paused; awaiting editorial eligibility review. | 2026-12-25 |
+| **Dead Ahead** | `globewits.com/games/dead-ahead` | Received while intake is paused; daily reset, guest completion and basic statistics eligibility review pending. | 2026-12-30 |
 | **DLE Club Puzzle Pack** | `dleclub.com/pack` | Standard eligibility review pending; optional materials requested for featured consideration. | 2026-12-24 |
 | **Duonova** | `duonova.io` | Daily reset, free guest completion and current eligibility checks pending. | 2026-12-19 |
 | **Dusk Relay** | `duskrelay.pages.dev` | Daily reset, free guest completion and current eligibility checks pending. Current hosting eligibility also needs review. | 2026-12-19 |
@@ -59,6 +60,7 @@ Only publicly accessible game identifiers and neutral status summaries are shown
 | **Miles Away** | `milesaway.world` | Daily reset, free guest completion and current eligibility checks pending. | 2026-12-19 |
 | **Mosaiku Daily Sudoku** | `mosaiku.app/daily` | Daily reset, free guest completion and current eligibility checks pending. | 2026-12-20 |
 | **NBA Krillion** | `nbakrillion.org` | Receipt acknowledged; editorial eligibility decision not yet recorded. | 2026-12-21 |
+| **NoAds Puzzles — Daily Word** | `noadspuzzles.com/daily-word` | Received while intake is paused; free guest completion and access to basic statistics and streaks need review. | 2026-12-31 |
 | **Nose Blackhead Removal 3D** | `noseblackhead3d.com` | Daily reset, free guest completion and current eligibility checks pending. | 2026-12-20 |
 | **Odd Orbit (30-second challenge)** | `digital-shelf.hobestnailsnspa.chatgpt.site/odd-orbit` | Daily reset, free guest completion and current eligibility checks pending. Current hosting eligibility also needs review. | 2026-12-20 |
 | **Odd Orbit (trivia)** | `www.oddorbit.io` | Daily reset, free guest completion and current eligibility checks pending. | 2026-12-19 |
